@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "items": [
+    {
+      "route_id": "1",
+      "name": "Центр — Вокзал",
+      "category": "Автобус",
+      "year": 2001,
+      "start_stop": "Центр",
+      "end_stop": "Вокзал",
+      "length_km": 12.5,
+      "stops_count": 18
+    },
+    {
+      "route_id": "2",
+      "name": "Парк — Порт",
+      "category": "Трамвай",
+      "year": 1985,
+      "start_stop": "Парк",
+      "end_stop": "Порт",
+      "length_km": 8.2,
+      "stops_count": 14
+    },
+    {
+      "route_id": "3",
+      "name": "Кольцевой",
+      "category": "Троллейбус",
+      "year": 1998,
+      "start_stop": "Площадь",
+      "end_stop": "Площадь",
+      "length_km": 15.0,
+      "stops_count": 22
+    }
+  ]
+}
